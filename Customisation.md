@@ -48,12 +48,18 @@ Important features to take note of:
     - add your variables to one of the '_miresearch.conf_' files listed above (or to a .conf file you pass in as a commandline option) see [custom conf file below](#2-Custom-CONF-file)
     - access your variables:
       - `MIResearch_config.parameters[extra_data_path]`
+      - **NOTE** the _MIResearch_config.parameters_ dictionary will also contain all default parameters and their default values. 
 
 A basic, yet complete, example customisation is seen below with a [custom subclass](#2-Custom-Subclass) and a [custom conf file](#2-Custom-CONF-file). 
 
 In addition a linux _systemd_ service file is included [systemd service for miresearch](#2-Systemd-Service-For-miresearch). 
 
 **Note:** not only does the custom subclass override methods from the _mi_subject.AbstractSubject_ parent class, it also adds additional options to the commandline interface provided by mirsearch.  
+
+## Custom Subclass
+
+Following is a custom subclass of _mi_subject.AbstractSubject_ . Full functionality is not filled out but basic potential is described. 
+
 
 ## Custom CONF file
 
